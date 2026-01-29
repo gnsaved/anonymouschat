@@ -1,0 +1,35 @@
+{
+  "name": "anonymous-chat-app",
+  "version": "1.0.0",
+  "description": "A sleek, minimalist anonymous chat application with instant room creation and link sharing",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000 || python3 -m http.server 8000",
+    "serve": "npx serve .",
+    "deploy": "gh-pages -d ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/anonymous-chat-app.git"
+  },
+  "keywords": [
+    "chat",
+    "anonymous",
+    "messaging",
+    "real-time",
+    "web-app",
+    "instant-messaging",
+    "link-sharing",
+    "privacy"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/anonymous-chat-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/anonymous-chat-app#readme",
+  "devDependencies": {
+    "gh-pages": "^6.0.0",
+    "serve": "^14.2.0"
+  }
+}
